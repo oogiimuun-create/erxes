@@ -103,6 +103,7 @@ export const AddTaskForm = ({ onClose }: { onClose: () => void }) => {
   };
 
   const onSubmit = async (data: TAddTask) => {
+    console.log
     createTask({
       variables: {
         ...data,

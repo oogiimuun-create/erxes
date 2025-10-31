@@ -117,3 +117,6 @@ For general help using erxes, please refer to the erxes documentation. For addit
 ## License
 See the <a href="https://github.com/erxes/erxes/blob/master/LICENSE.md" >**LICENSE**</a> file for licensing information.
 
+# hackaton-shu
+# hackaton-shu git init git add . git commit -m first commit git branch -M main git remote add origin https://github.com/hustleremi/hackaton-shu.git git push -u origin main
+# hackaton-shu
